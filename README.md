@@ -17,7 +17,7 @@ A shared whiteboard that straightens what you draw. I trained its network on 141
 </td>
 <td width="50%" valign="top">
 
-<a href="https://interline.abdullahghaffar.workers.dev/solo"><picture><source media="(prefers-reduced-motion: reduce)" srcset="pictures/interline-still.webp"><img src="pictures/interline.webp" alt="An Interline call: a grandmother speaks Spanish and reads English turned into Spanish" width="100%"></picture></a>
+<a href="https://interline.abdullahghaffar.workers.dev/solo"><picture><source media="(prefers-reduced-motion: reduce)" srcset="pictures/interline-still.webp"><img src="pictures/interline.webp" alt="An Interline call: Sam speaks English and his grandmother reads it in Spanish as he talks" width="100%"></picture></a>
 
 ### Interline
 
