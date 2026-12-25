@@ -1,4 +1,4 @@
-<a href="https://abdullahghaffar.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="pictures/banner-still.webp"><img src="pictures/banner.webp" alt="Abdullah Ghaffar, full-stack AI systems engineer. I build the app, the model inside it and the servers under it." width="100%"></picture></a>
+<a href="https://abdullahghaffar.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="pictures/front-still.webp"><img src="pictures/front.webp" alt="Abdullah Ghaffar, software and AI engineer. I build the app, the model inside it and the servers under it." width="100%"></picture></a>
 
 **[Walk through my portfolio](https://abdullahghaffar.vercel.app)**
 
@@ -56,6 +56,10 @@ A video editor for people who record in Urdu and English. In development.
 ### Research
 
 I work remotely with Dr. Muhammad Azeem Akbar’s group at LUT University, Finland, on AI agents in software teams, secure development and 6G. Four papers are accepted or published, and one is under review. [See them drawn from their own numbers](https://abdullahghaffar.vercel.app/research), or on [Google Scholar](https://scholar.google.com/citations?user=om9m2ewAAAAJ&hl=en).
+
+### Earlier work
+
+[enterprise-doc-search](https://github.com/abdullahghaffar9/enterprise-doc-search) finds the passages in your own PDFs that answer a question. [SmartHire](https://github.com/abdullahghaffar9/SmartHire-App) compares a resume with a job description. [Deep learning](https://github.com/abdullahghaffar9/ANN-Deep-Learning) and [language](https://github.com/abdullahghaffar9/Natural-Language-Processing) hold my lab notebooks, with every result in them.
 
 ### Say hello
 
