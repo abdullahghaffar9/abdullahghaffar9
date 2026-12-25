@@ -1,6 +1,6 @@
-<a href="https://abdullahghaffar.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="pictures/front-still.webp"><img src="pictures/front.webp" alt="Abdullah Ghaffar, software and AI engineer. I build the app, the model inside it and the servers under it." width="100%"></picture></a>
+<a href="https://abdullahghaffar.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="pictures/engineer-still.webp"><img src="pictures/engineer.webp" alt="Abdullah Ghaffar, Full-Stack AI Engineer. I build the app, the model inside it and the servers under it." width="100%"></picture></a>
 
-**[Walk through my portfolio](https://abdullahghaffar.vercel.app)**
+**[Walk through my portfolio](https://abdullahghaffar.vercel.app)** or [read my resume](https://abdullahghaffar.vercel.app/resume)
 
 <table>
 <tr>
