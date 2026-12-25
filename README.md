@@ -41,7 +41,7 @@ It watches its own confidence. When that drops, Prometheus raises an alert, Jenk
 </td>
 <td valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="pictures/klypp-still.webp"><img src="pictures/klypp.webp" alt="Silences being cut out of a recorded sentence in Urdu and English" width="100%"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="pictures/klypp-voice-still.webp"><img src="pictures/klypp-voice.webp" alt="Klypp, in development" width="100%"></picture>
 
 ### Klypp
 
