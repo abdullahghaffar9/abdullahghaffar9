@@ -53,6 +53,12 @@ A video editor for people who record in Urdu and English. In development.
 </tr>
 </table>
 
+### Stack
+
+**Full stack:** TypeScript, React, FastAPI, WebRTC, WebSockets, SQLite<br>
+**AI:** Python, PyTorch, Transformers, Whisper, WebGPU, Pinecone<br>
+**Deployment:** Docker, Kubernetes, Jenkins, Cloudflare, Prometheus, Grafana
+
 ### Research
 
 I work remotely with Dr. Muhammad Azeem Akbar’s group at LUT University, Finland, on AI agents in software teams, secure development and 6G. Four papers are accepted or published, and one is under review. [See them drawn from their own numbers](https://abdullahghaffar.vercel.app/research), or on [Google Scholar](https://scholar.google.com/citations?user=om9m2ewAAAAJ&hl=en).
